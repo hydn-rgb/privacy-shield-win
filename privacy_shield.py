@@ -77,7 +77,11 @@ TASKS = [
 
 
 def log(s=""):
-    print(s, flush=True)
+    try:
+        print(s, flush=True)
+    except (OSError, BrokenPipeError):
+        # 管道被下游 head 等截断时静默退出，不影响核心逻辑
+        pass
 
 
 def read_val(sub, name):
