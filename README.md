@@ -4,7 +4,9 @@ Windows 隐私加固轻量工具 —— 零依赖、可回滚、可自检。
 
 **核心思路**：能关的关掉；关不掉的加屏障让它发不出去。默认只读，显式命令才改。
 
-配套案例：[CASE_STUDY.md](CASE_STUDY.md) —— 完整记录"发现巨头小动作 → 决策 → 处置 → 实测 → 失误留痕"的闭环。
+配套案例：
+- [CASE_STUDY.md](CASE_STUDY.md) —— 隐私闭环："发现巨头小动作 → 决策 → 处置 → 实测 → 失误留痕"。
+- [CASE_STUDY_OLLAMA.md](CASE_STUDY_OLLAMA.md) —— 性能闭环："Ollama 迁 D 盘卡顿"实为路径冲突+双服务抢内存，含排除误判、算账、脱敏读取、before/after 与安全策略限制留痕。
 
 ---
 
