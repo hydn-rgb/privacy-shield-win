@@ -1,0 +1,17 @@
+# 运行时生成，含本机绝对路径 / 旧值快照，绝不上传
+backup/
+*.bak
+admin_shield.ps1
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# 系统/编辑器
+.DS_Store
+Thumbs.db
+*.log
+.vscode/
+.idea/
